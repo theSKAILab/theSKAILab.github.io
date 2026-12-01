@@ -20,15 +20,15 @@ permalink: /research/
 </figure>
 
 <p class="research-resource-links">
-<a href="https://sawgraph.com/">Project website</a>
-<a href="https://explorer.sawgraph.com/">SAWGraph Explorer app</a>
-<a href="https://github.com/SAWGraph">GitHub repositories</a>
+<a href="https://sawgraph.com/">SAWGraph Website</a>
+<a href="https://explorer.sawgraph.com/">SAWGraph Explorer App</a>
+<a href="https://github.com/SAWGraph">GitHub Repositories</a>
 </p>
 </div>
 
 <div class="research-project-content">
 <h2 class="research-project-title">Safe Agricultural Products and Water Graph (SAWGraph)</h2>
-<p>SAWGraph is an open knowledge network connecting PFAS observations and releases with information about facilities and industries, hydrology, geography, agriculture, and chemical substances. It supports research and decision-making by helping users investigate monitoring results and coverage, potential impacts, and possible contamination sources and pathways. Its PFAS, FRS, Spatial, and Hydrology knowledge graphs are registered with the Open Knowledge Network.</p>
+<p>SAWGraph is an open knowledge network connecting PFAS observations and releases with information about facilities and industries, hydrology, geography, agriculture, and chemical substances. It supports research and decision-making by helping users investigate monitoring results and coverage, potential impacts, and possible contamination sources and pathways. Its PFAS, FRS, Spatial, and Hydrology knowledge graphs are registered with the <a href="https://okn.us/">Open Knowledge Network</a>.</p>
 <p>SAWGraph develops <a href="https://sawgraph.com/ontologies.html">domain ontologies</a> that define concepts, relationships, and logical axioms for integrating information and supporting querying and reasoning across sources. These include ContaminOSO for contaminant observations and samples, the Facilities and Industries Ontology (FIO), the SAWGraph Spatial Ontology, the SAWGraph Water Ontology, and the DSSTox Ontology for chemical substances and their properties. These models build on established ontologies while addressing requirements specific to environmental contamination and its context.</p>
 <p>The FRS KG represents facilities from EPA’s Facility Registry Service (FRS), including their locations and industry classifications under the North American Industry Classification System (NAICS). SAWGraph’s spatial integration methods build on KnowWhereGraph, using shared spatial reference entities and precomputed topological relationships to support combined geospatial analyses across knowledge graphs.</p>
 <p>SAWGraph is supported by the <strong>U.S. National Science Foundation</strong> under <a href="https://www.nsf.gov/awardsearch/show-award?AWD_ID=2333782">Award No. 2333782</a> (Oct 2023–Sep 2027, estimated) as a Theme 1 project in the <strong>Prototype Open Knowledge Network (Proto-OKN)</strong> program. Led by SKAI Lab director Torsten Hahmann at the University of Maine, the collaboration includes Kansas State University, Pennsylvania State University, and Northeastern University, with researchers from the U.S. Environmental Protection Agency participating as federal partners.</p>
