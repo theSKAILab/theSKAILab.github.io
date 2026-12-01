@@ -20,17 +20,18 @@ permalink: /research/
 </figure>
 
 <p class="research-resource-links">
-<a href="https://sawgraph.com/">Website and Demos</a>
-<a href="https://github.com/SAWGraph">GitHub Repositories</a>
-<a href="https://sawgraph.com/ontologies.html">Ontologies</a>
+<a href="https://sawgraph.com/">Project website</a>
+<a href="https://explorer.sawgraph.com/">SAWGraph Explorer app</a>
+<a href="https://github.com/SAWGraph">GitHub repositories</a>
 </p>
 </div>
 
 <div class="research-project-content">
 <h2 class="research-project-title">Safe Agricultural Products and Water Graph (SAWGraph)</h2>
-<p>SAWGraph is an open knowledge network that integrates PFAS observations with information about facilities and industries, hydrology, geography, agriculture, and chemical substances. It supports investigation of monitoring results and coverage, potential impacts, and possible contamination sources and pathways.</p>
-<p>Its ontology framework includes <strong>ContaminOSO</strong> for contamination observations and samples, the <strong>Facilities and Industries Ontology</strong>, the <strong>SAWGraph Spatial Ontology</strong>, the <strong>SAWGraph Water Ontology</strong>, and the <strong>DSSTox Ontology</strong> for chemical substances and their properties. These ontologies reuse and extend established models, with dataset-specific extensions that connect source data to the broader framework for integrated querying and analysis.</p>
-<p>SAWGraph is supported by the <strong>U.S. National Science Foundation</strong> under <a href="https://www.nsf.gov/awardsearch/show-award?AWD_ID=2333782">Award No. 2333782</a> (Oct 2023–Sep 2027, estimated) as a Theme 1 project in the <strong>Prototype Open Knowledge Network (Proto-OKN)</strong> program. Led by SKAI Lab director Torsten Hahmann, the collaboration includes the University of Maine, Kansas State University, Pennsylvania State University, and Northeastern University, with researchers from the U.S. Environmental Protection Agency participating as federal partners.</p>
+<p>SAWGraph is an open knowledge network connecting PFAS observations and releases with information about facilities and industries, hydrology, geography, agriculture, and chemical substances. It supports research and decision-making by helping users investigate monitoring results and coverage, potential impacts, and possible contamination sources and pathways. Its PFAS, FRS, Spatial, and Hydrology knowledge graphs are registered with the Open Knowledge Network.</p>
+<p>SAWGraph develops <a href="https://sawgraph.com/ontologies.html">domain ontologies</a> that define concepts, relationships, and logical axioms for integrating information and supporting querying and reasoning across sources. These include ContaminOSO for contaminant observations and samples, the Facilities and Industries Ontology (FIO), the SAWGraph Spatial Ontology, the SAWGraph Water Ontology, and the DSSTox Ontology for chemical substances and their properties. These models build on established ontologies while addressing requirements specific to environmental contamination and its context.</p>
+<p>The FRS KG represents facilities from EPA’s Facility Registry Service (FRS), including their locations and industry classifications under the North American Industry Classification System (NAICS). SAWGraph’s spatial integration methods build on KnowWhereGraph, using shared spatial reference entities and precomputed topological relationships to support combined geospatial analyses across knowledge graphs.</p>
+<p>SAWGraph is supported by the <strong>U.S. National Science Foundation</strong> under <a href="https://www.nsf.gov/awardsearch/show-award?AWD_ID=2333782">Award No. 2333782</a> (Oct 2023–Sep 2027, estimated) as a Theme 1 project in the <strong>Prototype Open Knowledge Network (Proto-OKN)</strong> program. Led by SKAI Lab director Torsten Hahmann at the University of Maine, the collaboration includes Kansas State University, Pennsylvania State University, and Northeastern University, with researchers from the U.S. Environmental Protection Agency participating as federal partners.</p>
 </div>
 </article>
 
