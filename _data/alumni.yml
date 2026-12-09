@@ -1,45 +1,62 @@
 # Former lab members, shown in a table on the Team page.
 # Each entry needs: name, duration, info
 
+- name: "Jiudi Zhen"
+  role: "Graduate Research Assistant"
+  duration: "" #2020–2024
+  degree: ""
+  info: "PhD (in progress), Spatial Information Science & Engineering"
+
+- name: "Xuelian Zhang"
+  role: ""
+  duration: "" #2020–2024
+  degree: "MS (2025), Data Science"
+  info: ""
+
 - name: "Kingsley Wiafe-Kwakye"
   role: "Graduate Research Assistant"
   duration: "" #2020–2024
-  degree: "PhD, Spatial Information Science & Engineering (2024)"
+  degree: "PhD (2024), Spatial Information Science & Engineering"
   info: "Ontologist, Amazon"
 
 - name: "Sanonda Datta Gupta"
-  role: "Collaborating Student"
+  role: "Collaborating student"
   duration: ""
-  degree: "MS, Computer Science (2023)"
+  degree: "MS (2023), Computer Science"
   info: "PhD candidate, Drexel University"
 
 - name: "Robert Powell II"
   role: "Graduate Research Assistant"
   duration: ""
-  degree: "MS, Computer Science (2021)"
+  degree: "MS (2021), Computer Science"
   info: "Software Architect, Northrop Grumman"
 
 - name: "Azadeh Izadi"
-  role: "Collaborating Visiting Student"
+  role: "PhD student and collaborating visiting student"
   duration: ""
-  degree: "PhD, Massey University (2021)"
+  degree: "PhD (2021), Massey University"
   info: "Assistant Professor, University of Houston, Downtown"
 
 - name: "Shirly Stephen"
   role: "Graduate Research Assistant"
   duration: ""
-  degree: "PhD, Spatial Information Science & Engineering (2020)"
+  degree: "MS (2016) and PhD (2020), Spatial Information Science & Engineering"
   info: "Postdoctoral Researcher, UC Santa Barbara"
+
+- name: "Stanley Small"
+  role: "Honors thesis student"
+  duration: ""
+  degree: "BS (2019), Computer Science"
+  info: "Software Engineer, NVIDIA"
 
 - name: "Gregory Kritzman"
   role: "Graduate Research Assistant"
   duration: ""
-  degree: ""
+  degree: "MS (2018), Spatial Information Science & Engineering"
   info: ""
 
-- name: "Stanley Small"
-  role: "Honors Thesis Student"
+- name: "Xueying Gu"
+  role: ""
   duration: ""
-  degree: "BS, Computer Science (2019)"
-  info: "Software Engineer, NVIDIA"
-
+  degree: "MS (2015), Spatial Information Science & Engineering"
+  info: ""
