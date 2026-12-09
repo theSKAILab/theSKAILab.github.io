@@ -45,3 +45,11 @@
   info: "PhD candidate, Interdisciplinary Studies"
   profile: ""
   orcid: "https://orcid.org/0000-0001-5072-2691"
+
+- name: "Raymond (Jake) Emerson"
+  photo: "team/JEmerson.jpg"
+  role: "PhD student (part-time)"
+  info: "PhD student, Spatial Information Science & Engineering"
+  profile: "https://www.jax.org/people/jake-emerson"
+  orcid: "https://orcid.org/0000-0003-0617-9219"
+  
