@@ -1,7 +1,12 @@
 # Keep entries in reverse chronological order.
-# The homepage Highlights box displays the first four entries.
+# The homepage Highlights box displays headline/date of the first four entries.
 # Use plain text for headlines and descriptions.
 # Links are optional; add each link with text and url.
+
+- date: "18 November 2026"
+  headline: "Hahmann presents SAWGraph at USGS Community for Data Integration (CDI) Reproducible Scientific Communication Quarterly Call"
+  description: >-
+    SKAI Lab director Torsten Hahmann gave an invited presentation at the Reproducible Scientific Communication quarterly call of the U.S. Geological Survey’s Community for Data Integration (CDI). He discussed the development, architecture, and uses of SAWGraph and the SAWGraph Explorer.
 
 - date: "26 September–1 October 2026"
   headline: "Hahmann participates in ISAO 2026"
@@ -10,6 +15,16 @@
   links:
     - text: "View the ISAO program"
       url: "https://foisconference.org/isao/"
+
+- date: "25 September 2026"
+  headline: "SAWGraph contributes four knowledge graphs to NSF’s Open Knowledge Network launch"
+  description: >-
+    Four knowledge graphs developed by the SAWGraph research team, led by SKAI Lab director Torsten Hahmann, were among the 43 included in the launch of the National Science Foundation’s Open Knowledge Network (OKN). Developed through NSF’s Prototype Open Knowledge Network program, OKN connects publicly accessible data across disciplines to support research, decision-making, and artificial intelligence applications. The SAWGraph knowledge graphs support PFAS monitoring and impact assessment, alongside broader uses involving hydrologic networks, their connectivity, and industrial activity across the United States.
+  links:
+    - text: "Read the NSF announcement"
+      url: "https://www.nsf.gov/tip/updates/nsf-launches-open-knowledge-network-national-open-data"
+    - text: "Explore the Open Knowledge Network"
+      url: "https://okn.us/"
 
 - date: "22 September 2026"
   headline: "Schweikert presents SAWGraph research at IFOW 2026"
@@ -53,7 +68,7 @@
 - date: "10 October 2023"
   headline: "SAWGraph receives $1.5 million in NSF funding to help track PFAS"
   description: >-
-    SKAI Lab director Torsten Hahmann leads a team awarded $1.5 million from NSF to develop SAWGraph, an open knowledge network connecting PFAS contamination data with information about potential sources and environmental pathways.
+    SKAI Lab director Torsten Hahmann leads a team awarded $1.5 million from the National Science Foundation (NSF) to develop SAWGraph, an open knowledge network connecting PFAS contamination data with information about potential sources and environmental pathways.
   links:
     - text: "Read the UMaine News article"
       url: "https://umaine.edu/news/2023/10/umaine-leading-development-of-new-state-of-the-art-tool-for-tracking-pfas-nationwide/"
