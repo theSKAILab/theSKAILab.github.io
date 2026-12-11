@@ -64,7 +64,7 @@ permalink: /team/
 {% endif %}
 
 {% if site.data.team_members.size > 0 %}
-## Research Assistants
+## Current Lab Members
 <div class="team-grid" markdown="0">
 {% for member in site.data.team_members %}
 <div class="team-card">
